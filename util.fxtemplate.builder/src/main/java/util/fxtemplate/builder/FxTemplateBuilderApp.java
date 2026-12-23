@@ -9,11 +9,12 @@ import java.nio.file.Paths;
 public class FxTemplateBuilderApp {
 	private static final boolean enabled = false;
 	
-	private static final String filePrefix = "WebKit";
-	
-	private static final String packageName = "spike.webkit";
+	private static final String filePrefix = "Useon";
+	private static final String packageName = "com.protoplant.spike.useon";
+
 //	private static final String destFolder = "../../protoplant_java/";
-	private static final String destFolder = "../../../spike/";
+	private static final String destFolder = "../../spike_java/";
+//	private static final String destFolder = "../../../spike/";
 
 //	private static final String packageName = "prj.test";
 //	private static final String destFolder = "../../prj/";
